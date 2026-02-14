@@ -1,0 +1,371 @@
+{
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Domino's Pizza Brigade Road",
+      "imageUrl": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+      "cuisines": ["Pizza", "Italian"],
+      "avgRating": 3.8,
+      "costForTwo": 60000,
+      "costForTwoString": "₹600 for two",
+      "deliveryTime": 28,
+      "menu": [
+        { "itemId": "r1m1", "category": "Pizza", "name": "Margherita Pizza", "price": 249 },
+        { "itemId": "r1m2", "category": "Pizza", "name": "Pepperoni Pizza", "price": 349 },
+        { "itemId": "r1m3", "category": "Pizza", "name": "Farmhouse Pizza", "price": 299 },
+        { "itemId": "r1m4", "category": "Pizza", "name": "Veggie Paradise", "price": 279 },
+        { "itemId": "r1m5", "category": "Sides", "name": "Garlic Bread", "price": 129 },
+        { "itemId": "r1m6", "category": "Dessert", "name": "Choco Lava Cake", "price": 99 }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Super Pizza Hub",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQynKAtD1jF4MElJGeQiXp9IxgDkrY8Z7tKA&s",
+      "cuisines": ["Pizza"],
+      "avgRating": 4.0,
+      "costForTwo": 50000,
+      "costForTwoString": "₹500 for two",
+      "deliveryTime": 26,
+      "menu": [
+        { "itemId": "r2m1", "category": "Pizza", "name": "Paneer Tikka Pizza", "price": 319 },
+        { "itemId": "r2m2", "category": "Pizza", "name": "Mexican Green Wave", "price": 329 },
+        { "itemId": "r2m3", "category": "Pizza", "name": "Cheese Burst Pizza", "price": 349 },
+        { "itemId": "r2m4", "category": "Sides", "name": "Cheese Garlic Bread", "price": 149 },
+        { "itemId": "r2m5", "category": "Dessert", "name": "Brownie", "price": 109 },
+        { "itemId": "r2m6", "category": "Beverage", "name": "Pepsi 500ml", "price": 60 }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Pizza Corner Express",
+      "imageUrl": "https://img.freepik.com/premium-photo/delicious-food-platter_1199678-476.jpg",
+      "cuisines": ["Pizza", "Fast Food"],
+      "avgRating": 4.2,
+      "costForTwo": 45000,
+      "costForTwoString": "₹450 for two",
+      "deliveryTime": 24,
+      "menu": [
+        { "itemId": "r3m1", "category": "Pizza", "name": "BBQ Chicken Pizza", "price": 349 },
+        { "itemId": "r3m2", "category": "Pizza", "name": "Double Cheese Pizza", "price": 299 },
+        { "itemId": "r3m3", "category": "Pasta", "name": "White Sauce Pasta", "price": 199 },
+        { "itemId": "r3m4", "category": "Pasta", "name": "Red Sauce Pasta", "price": 189 },
+        { "itemId": "r3m5", "category": "Sides", "name": "Stuffed Garlic Bread", "price": 169 },
+        { "itemId": "r3m6", "category": "Beverage", "name": "Sprite 500ml", "price": 60 }
+      ]
+    },
+
+    {
+      "id": "r4",
+      "name": "Burger King Koramangala",
+      "imageUrl": "https://cdn4.singleinterface.com/files/banner_images/34404/88_1624883118_TandooriZingerBoxmin.jpg",
+      "cuisines": ["Burgers"],
+      "avgRating": 3.9,
+      "costForTwo": 45000,
+      "costForTwoString": "₹450 for two",
+      "deliveryTime": 27,
+      "menu": [
+        { "itemId": "r4m1", "category": "Burger", "name": "Whopper Burger", "price": 199 },
+        { "itemId": "r4m2", "category": "Burger", "name": "Chicken Whopper", "price": 219 },
+        { "itemId": "r4m3", "category": "Burger", "name": "Veg Burger", "price": 149 },
+        { "itemId": "r4m4", "category": "Sides", "name": "French Fries", "price": 99 },
+        { "itemId": "r4m5", "category": "Sides", "name": "Onion Rings", "price": 119 },
+        { "itemId": "r4m6", "category": "Beverage", "name": "Coke 500ml", "price": 60 }
+      ]
+    },
+
+    {
+      "id": "r5",
+      "name": "Burger House MG Road",
+      "imageUrl": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+      "cuisines": ["Burgers", "Fast Food"],
+      "avgRating": 4.1,
+      "costForTwo": 42000,
+      "costForTwoString": "₹420 for two",
+      "deliveryTime": 22,
+      "menu": [
+        { "itemId": "r5m1", "category": "Burger", "name": "Double Patty Burger", "price": 249 },
+        { "itemId": "r5m2", "category": "Burger", "name": "Classic Veg Burger", "price": 139 },
+        { "itemId": "r5m3", "category": "Burger", "name": "Spicy Chicken Burger", "price": 189 },
+        { "itemId": "r5m4", "category": "Sides", "name": "Loaded Fries", "price": 149 },
+        { "itemId": "r5m5", "category": "Sides", "name": "Cheese Nuggets", "price": 159 },
+        { "itemId": "r5m6", "category": "Beverage", "name": "Cold Coffee", "price": 120 }
+      ]
+    },
+   
+{
+  "id": "r6",
+  "name": "Burger Point Express",
+  "imageUrl": "https://img.freepik.com/premium-photo/delicious-food-platter_1199678-476.jpg",
+  "cuisines": ["Burgers"],
+  "avgRating": 3.7,
+  "costForTwo": 40000,
+  "costForTwoString": "₹400 for two",
+  "deliveryTime": 23,
+  "menu": [
+    { "itemId": "r6m1", "category": "Burger", "name": "Cheese Burger", "price": 159 },
+    { "itemId": "r6m2", "category": "Burger", "name": "BBQ Chicken Burger", "price": 199 },
+    { "itemId": "r6m3", "category": "Burger", "name": "Paneer Burger", "price": 149 },
+    { "itemId": "r6m4", "category": "Sides", "name": "French Fries", "price": 99 },
+    { "itemId": "r6m5", "category": "Sides", "name": "Chicken Nuggets", "price": 179 },
+    { "itemId": "r6m6", "category": "Beverage", "name": "Coke 500ml", "price": 60 }
+  ]
+},
+{
+  "id": "r7",
+  "name": "KFC Burger Point",
+  "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQynKAtD1jF4MElJGeQiXp9IxgDkrY8Z7tKA&s",
+  "cuisines": ["Fried Chicken", "Burgers"],
+  "avgRating": 4.2,
+  "costForTwo": 40000,
+  "costForTwoString": "₹400 for two",
+  "deliveryTime": 32,
+  "menu": [
+    { "itemId": "r7m1", "category": "Chicken", "name": "Chicken Bucket", "price": 499 },
+    { "itemId": "r7m2", "category": "Chicken", "name": "Hot Wings", "price": 249 },
+    { "itemId": "r7m3", "category": "Burger", "name": "Zinger Burger", "price": 199 },
+    { "itemId": "r7m4", "category": "Burger", "name": "Veg Zinger", "price": 169 },
+    { "itemId": "r7m5", "category": "Sides", "name": "Fries", "price": 99 },
+    { "itemId": "r7m6", "category": "Beverage", "name": "Pepsi 500ml", "price": 60 }
+  ]
+},
+{
+  "id": "r8",
+  "name": "McDonald's Burger Hub",
+  "imageUrl": "https://cdn4.singleinterface.com/files/banner_images/34404/88_1624883118_TandooriZingerBoxmin.jpg",
+  "cuisines": ["Burgers", "Fries"],
+  "avgRating": 4.0,
+  "costForTwo": 50000,
+  "costForTwoString": "₹500 for two",
+  "deliveryTime": 25,
+  "menu": [
+    { "itemId": "r8m1", "category": "Burger", "name": "McAloo Tikki", "price": 129 },
+    { "itemId": "r8m2", "category": "Burger", "name": "McChicken", "price": 179 },
+    { "itemId": "r8m3", "category": "Burger", "name": "Filet-O-Fish", "price": 199 },
+    { "itemId": "r8m4", "category": "Sides", "name": "Fries Large", "price": 129 },
+    { "itemId": "r8m5", "category": "Dessert", "name": "Soft Serve", "price": 59 },
+    { "itemId": "r8m6", "category": "Beverage", "name": "Coke Float", "price": 89 }
+  ]
+},
+{
+  "id": "r9",
+  "name": "Biryani Blues HSR",
+  "imageUrl": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+  "cuisines": ["Biryani"],
+  "avgRating": 3.8,
+  "costForTwo": 65000,
+  "costForTwoString": "₹650 for two",
+  "deliveryTime": 31,
+  "menu": [
+    { "itemId": "r9m1", "category": "Biryani", "name": "Chicken Biryani", "price": 299 },
+    { "itemId": "r9m2", "category": "Biryani", "name": "Mutton Biryani", "price": 399 },
+    { "itemId": "r9m3", "category": "Biryani", "name": "Egg Biryani", "price": 249 },
+    { "itemId": "r9m4", "category": "Biryani", "name": "Veg Biryani", "price": 199 },
+    { "itemId": "r9m5", "category": "Sides", "name": "Raita", "price": 49 },
+    { "itemId": "r9m6", "category": "Beverage", "name": "Lassi", "price": 79 }
+  ]
+},
+{
+  "id": "r10",
+  "name": "Hyderabadi Biryani House",
+  "imageUrl": "https://img.freepik.com/premium-photo/delicious-food-platter_1199678-476.jpg",
+  "cuisines": ["Biryani", "North Indian"],
+  "avgRating": 4.3,
+  "costForTwo": 70000,
+  "costForTwoString": "₹700 for two",
+  "deliveryTime": 29,
+  "menu": [
+    { "itemId": "r10m1", "category": "Biryani", "name": "Special Chicken Biryani", "price": 349 },
+    { "itemId": "r10m2", "category": "Biryani", "name": "Paneer Biryani", "price": 279 },
+    { "itemId": "r10m3", "category": "Biryani", "name": "Mutton Dum Biryani", "price": 429 },
+    { "itemId": "r10m4", "category": "North Indian", "name": "Butter Chicken", "price": 359 },
+    { "itemId": "r10m5", "category": "North Indian", "name": "Dal Makhani", "price": 249 },
+    { "itemId": "r10m6", "category": "Beverage", "name": "Sweet Lassi", "price": 89 }
+  ]
+},
+{
+  "id": "r11",
+  "name": "Royal Biryani Express",
+  "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQynKAtD1jF4MElJGeQiXp9IxgDkrY8Z7tKA&s",
+  "cuisines": ["Biryani"],
+  "avgRating": 4.1,
+  "costForTwo": 60000,
+  "costForTwoString": "₹600 for two",
+  "deliveryTime": 27,
+  "menu": [
+    { "itemId": "r11m1", "category": "Biryani", "name": "Royal Chicken Biryani", "price": 329 },
+    { "itemId": "r11m2", "category": "Biryani", "name": "Veg Dum Biryani", "price": 249 },
+    { "itemId": "r11m3", "category": "Biryani", "name": "Egg Biryani", "price": 229 },
+    { "itemId": "r11m4", "category": "Sides", "name": "Raita", "price": 49 },
+    { "itemId": "r11m5", "category": "Sides", "name": "Salad", "price": 59 },
+    { "itemId": "r11m6", "category": "Beverage", "name": "Buttermilk", "price": 69 }
+  ]
+},
+{
+  "id": "r12",
+  "name": "Taco Bell Malleshwaram",
+  "imageUrl": "https://cdn4.singleinterface.com/files/banner_images/34404/88_1624883118_TandooriZingerBoxmin.jpg",
+  "cuisines": ["Mexican"],
+  "avgRating": 3.9,
+  "costForTwo": 55000,
+  "costForTwoString": "₹550 for two",
+  "deliveryTime": 26,
+  "menu": [
+    { "itemId": "r12m1", "category": "Mexican", "name": "Crunchy Taco", "price": 179 },
+    { "itemId": "r12m2", "category": "Mexican", "name": "Veg Burrito", "price": 229 },
+    { "itemId": "r12m3", "category": "Mexican", "name": "Chicken Burrito", "price": 249 },
+    { "itemId": "r12m4", "category": "Mexican", "name": "Loaded Nachos", "price": 199 },
+    { "itemId": "r12m5", "category": "Sides", "name": "Mexican Fries", "price": 129 },
+    { "itemId": "r12m6", "category": "Beverage", "name": "Iced Tea", "price": 89 }
+  ]
+},
+{
+  "id": "r13",
+  "name": "Mexican Taco Fiesta",
+  "imageUrl": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+  "cuisines": ["Mexican"],
+  "avgRating": 4.2,
+  "costForTwo": 48000,
+  "costForTwoString": "₹480 for two",
+  "deliveryTime": 24,
+  "menu": [
+    { "itemId": "r13m1", "category": "Mexican", "name": "Veg Quesadilla", "price": 249 },
+    { "itemId": "r13m2", "category": "Mexican", "name": "Chicken Quesadilla", "price": 279 },
+    { "itemId": "r13m3", "category": "Mexican", "name": "Loaded Nachos", "price": 199 },
+    { "itemId": "r13m4", "category": "Mexican", "name": "Soft Taco", "price": 169 },
+    { "itemId": "r13m5", "category": "Sides", "name": "Cheese Dip", "price": 99 },
+    { "itemId": "r13m6", "category": "Beverage", "name": "Lemonade", "price": 79 }
+  ]
+},
+{
+  "id": "r14",
+  "name": "Subway Sandwich Point",
+  "imageUrl": "https://img.freepik.com/premium-photo/delicious-food-platter_1199678-476.jpg",
+  "cuisines": ["Sandwich"],
+  "avgRating": 4.2,
+  "costForTwo": 40000,
+  "costForTwoString": "₹400 for two",
+  "deliveryTime": 22,
+  "menu": [
+    { "itemId": "r14m1", "category": "Sandwich", "name": "Veggie Delight", "price": 149 },
+    { "itemId": "r14m2", "category": "Sandwich", "name": "Chicken Teriyaki", "price": 199 },
+    { "itemId": "r14m3", "category": "Sandwich", "name": "Paneer Tikka Sub", "price": 179 },
+    { "itemId": "r14m4", "category": "Sides", "name": "Cookies", "price": 49 },
+    { "itemId": "r14m5", "category": "Sides", "name": "Nachos", "price": 99 },
+    { "itemId": "r14m6", "category": "Beverage", "name": "Cold Coffee", "price": 109 }
+  ]
+},
+{
+  "id": "r15",
+  "name": "Wow Momos Express",
+  "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQynKAtD1jF4MElJGeQiXp9IxgDkrY8Z7tKA&s",
+  "cuisines": ["Momos"],
+  "avgRating": 4.3,
+  "costForTwo": 35000,
+  "costForTwoString": "₹350 for two",
+  "deliveryTime": 24,
+  "menu": [
+    { "itemId": "r15m1", "category": "Momos", "name": "Veg Momos", "price": 99 },
+    { "itemId": "r15m2", "category": "Momos", "name": "Chicken Momos", "price": 129 },
+    { "itemId": "r15m3", "category": "Momos", "name": "Fried Momos", "price": 149 },
+    { "itemId": "r15m4", "category": "Momos", "name": "Paneer Momos", "price": 139 },
+    { "itemId": "r15m5", "category": "Sides", "name": "Chilli Sauce", "price": 20 },
+    { "itemId": "r15m6", "category": "Beverage", "name": "Mojito", "price": 89 }
+  ]
+},
+{
+  "id": "r16",
+  "name": "Italian Pizza Delight",
+  "imageUrl": "https://cdn4.singleinterface.com/files/banner_images/34404/88_1624883118_TandooriZingerBoxmin.jpg",
+  "cuisines": ["Pizza", "Italian"],
+  "avgRating": 4.4,
+  "costForTwo": 65000,
+  "costForTwoString": "₹650 for two",
+  "deliveryTime": 29,
+  "menu": [
+    { "itemId": "r16m1", "category": "Pizza", "name": "Italian Special Pizza", "price": 399 },
+    { "itemId": "r16m2", "category": "Pizza", "name": "Four Cheese Pizza", "price": 379 },
+    { "itemId": "r16m3", "category": "Pasta", "name": "Alfredo Pasta", "price": 249 },
+    { "itemId": "r16m4", "category": "Pasta", "name": "Arrabiata Pasta", "price": 229 },
+    { "itemId": "r16m5", "category": "Sides", "name": "Garlic Bread", "price": 129 },
+    { "itemId": "r16m6", "category": "Dessert", "name": "Tiramisu", "price": 199 }
+  ]
+},
+{
+  "id": "r17",
+  "name": "Fast Food Burger Town",
+  "imageUrl": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+  "cuisines": ["Burgers"],
+  "avgRating": 3.6,
+  "costForTwo": 38000,
+  "costForTwoString": "₹380 for two",
+  "deliveryTime": 20,
+  "menu": [
+    { "itemId": "r17m1", "category": "Burger", "name": "Classic Veg Burger", "price": 129 },
+    { "itemId": "r17m2", "category": "Burger", "name": "BBQ Chicken Burger", "price": 199 },
+    { "itemId": "r17m3", "category": "Burger", "name": "Cheese Burst Burger", "price": 179 },
+    { "itemId": "r17m4", "category": "Sides", "name": "Loaded Fries", "price": 149 },
+    { "itemId": "r17m5", "category": "Sides", "name": "Chicken Nuggets", "price": 169 },
+    { "itemId": "r17m6", "category": "Beverage", "name": "Cold Coffee", "price": 109 }
+  ]
+},
+{
+  "id": "r18",
+  "name": "North Indian Spice Hub",
+  "imageUrl": "https://img.freepik.com/premium-photo/delicious-food-platter_1199678-476.jpg",
+  "cuisines": ["North Indian"],
+  "avgRating": 4.5,
+  "costForTwo": 60000,
+  "costForTwoString": "₹600 for two",
+  "deliveryTime": 30,
+  "menu": [
+    { "itemId": "r18m1", "category": "North Indian", "name": "Butter Chicken", "price": 349 },
+    { "itemId": "r18m2", "category": "North Indian", "name": "Paneer Butter Masala", "price": 299 },
+    { "itemId": "r18m3", "category": "North Indian", "name": "Chicken Tikka Masala", "price": 329 },
+    { "itemId": "r18m4", "category": "North Indian", "name": "Dal Makhani", "price": 249 },
+    { "itemId": "r18m5", "category": "Bread", "name": "Butter Naan", "price": 49 },
+    { "itemId": "r18m6", "category": "Beverage", "name": "Lassi", "price": 79 }
+  ]
+},
+{
+  "id": "r19",
+  "name": "Express Pizza & Burger",
+  "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQynKAtD1jF4MElJGeQiXp9IxgDkrY8Z7tKA&s",
+  "cuisines": ["Pizza", "Burgers"],
+  "avgRating": 4.1,
+  "costForTwo": 55000,
+  "costForTwoString": "₹550 for two",
+  "deliveryTime": 25,
+  "menu": [
+    { "itemId": "r19m1", "category": "Pizza", "name": "Loaded Veg Pizza", "price": 299 },
+    { "itemId": "r19m2", "category": "Burger", "name": "Crunchy Chicken Burger", "price": 189 },
+    { "itemId": "r19m3", "category": "Pizza", "name": "Cheese Burst Pizza", "price": 329 },
+    { "itemId": "r19m4", "category": "Burger", "name": "Veggie Burger", "price": 149 },
+    { "itemId": "r19m5", "category": "Sides", "name": "Fries", "price": 99 },
+    { "itemId": "r19m6", "category": "Beverage", "name": "Pepsi 500ml", "price": 60 }
+  ]
+},
+{
+  "id": "r20",
+  "name": "Mega Biryani & Pizza Point",
+  "imageUrl": "https://cdn4.singleinterface.com/files/banner_images/34404/88_1624883118_TandooriZingerBoxmin.jpg",
+  "cuisines": ["Biryani", "Pizza"],
+  "avgRating": 4.2,
+  "costForTwo": 70000,
+  "costForTwoString": "₹700 for two",
+  "deliveryTime": 33,
+  "menu": [
+    { "itemId": "r20m1", "category": "Biryani", "name": "Mega Chicken Biryani", "price": 399 },
+    { "itemId": "r20m2", "category": "Pizza", "name": "Family Size Pizza", "price": 499 },
+    { "itemId": "r20m3", "category": "Biryani", "name": "Veg Dum Biryani", "price": 249 },
+    { "itemId": "r20m4", "category": "Pizza", "name": "Paneer Tikka Pizza", "price": 319 },
+    { "itemId": "r20m5", "category": "Sides", "name": "Raita", "price": 49 },
+    { "itemId": "r20m6", "category": "Beverage", "name": "Mango Lassi", "price": 89 }
+  ]
+}
+
+
+
+   
+  ]
+}

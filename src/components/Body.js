@@ -1,6 +1,7 @@
 import RestaurantCard from "./RestaurantCard";
 import { useEffect, useState } from "react";
 import Shimer from "./Shimer";
+import { Link } from "react-router-dom";
 
 const Body = () => {
   const [listOfRestaurant, setlistOfRestaurant] = useState([]);
@@ -16,15 +17,15 @@ const Body = () => {
 
   const fatchData = async () => {
     const data = await fetch(
-      "https://corsproxy.io/?https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.9351929&lng=77.62448069999999&page_type=DESKTOP_WEB_LISTING",
+      "http://localhost:5000/restaurants",
     );
 
     const json = await data.json();
 
-    
-    setlistOfRestaurant(json.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants);
-    console.log(json.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants);
-    setFilteredRestaurant(json.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants);
+    console.log(json);
+    setlistOfRestaurant(json);
+    // console.log(json.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants);
+    setFilteredRestaurant(json);
    
   };
 
@@ -37,7 +38,7 @@ const Body = () => {
           className="filter-btn"
           onClick={() => {
             const filterList = filteredRestaurant.filter(
-              (res) => res.info.avgRating > 4.3,
+              (res) => res.avgRating > 4.3,
             );
             setFilteredRestaurant(filterList);
           }}
@@ -61,7 +62,7 @@ const Body = () => {
               // filter the restro card and udate the ui
               // serach text
               const filterList = listOfRestaurant.filter((res) =>
-                res.info.name.toLowerCase().includes(searchText.toLowerCase()),
+                res.name.toLowerCase().includes(searchText.toLowerCase()),
               );
               console.log(searchText);
               setFilteredRestaurant(filterList);
@@ -74,7 +75,9 @@ const Body = () => {
 
       <div className="restro-container">
         {filteredRestaurant.map((res) => (
-          <RestaurantCard key={res.info.id} resdata={res} />
+         <Link className="restaurant-link" to={"/restaurnts/"+ res.id} key={res.id}>
+          <RestaurantCard  resdata={res} />
+         </Link>
         ))}
       </div>
     </div>

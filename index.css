@@ -119,3 +119,17 @@
     cursor: pointer;
 }
 
+
+
+.restaurant-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.restInfo{
+    display: flex;
+   justify-content: center;
+   gap: 50px;
+   margin: 20px;
+   padding: 20px;
+}
