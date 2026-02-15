@@ -38,7 +38,7 @@ const Body = () => {
           className="filter-btn"
           onClick={() => {
             const filterList = filteredRestaurant.filter(
-              (res) => res.avgRating > 4.3,
+              (res) => res.avgRating > 4,
             );
             setFilteredRestaurant(filterList);
           }}

@@ -133,3 +133,17 @@
    margin: 20px;
    padding: 20px;
 }
+
+.user-card{
+   padding: 10px;
+   margin: 10px;
+   border: 1px solid black;
+   display: flex;
+   justify-content:space-between;
+   
+}
+
+.user-image{
+    width: 400px;
+    height: 400px;
+}
