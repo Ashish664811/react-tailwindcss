@@ -16,13 +16,13 @@ const onlineStatus = useOnlineStatus();
 
   return (
 
-    <div className="header">
+    <div className="flex justify-between bg-pink-50 shadow-lg mb-2">
       <div className="logo-container">
-        <img className="logo" src={LOGO_URL} />
+        <img className="w-30" src={LOGO_URL} />
       </div>
 
-      <div className="nav-items">
-        <ul>
+      <div className="flex items-center pr-6">
+        <ul className="flex gap-5">
           <li>
             Online Status: <span>{onlineStatus ? "✅" : "🔴"}</span>
           </li>
@@ -39,7 +39,8 @@ const onlineStatus = useOnlineStatus();
             <Link to="/grocery">Grocery</Link>
           </li>
           <li>Cart</li>
-          <button
+         <li>
+           <button
             onClick={() => {
               buttonName === "Login"
                 ? setButtonName("LogOut")
@@ -49,6 +50,7 @@ const onlineStatus = useOnlineStatus();
           >
             {buttonName}
           </button>
+         </li>
         </ul>
       </div>
     </div>

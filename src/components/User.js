@@ -1,45 +1,38 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const User = (props) =>{
+const User = () => {
+  const [useinfo, setUserInfo] = useState(null);
 
-    const [count,setCount] = useState(0);
+  useEffect(() => {
+    getUser();
+  }, []);
 
-    const [count2]= useState(1);
+  const getUser = async () => {
+    const data = await fetch("https://api.github.com/users/Ashish664811");
 
-    const [useinfo,setUserInfo] = useState(null);
+    const json = await data.json();
 
-    
-    useEffect(()=>{
-        getUser();
-    },[]);
+    setUserInfo(json);
+  };
 
-    const getUser = async ()=>{
-            const data = await fetch(
-                "https://api.github.com/users/Ashish664811",
-            );
+  const { name, location, bio, avatar_url, blog } = useinfo || {};
 
-            const json = await data.json();
-            
-            setUserInfo(json);
-    }
-
-    const {name,location,bio,avatar_url,blog} = useinfo || {};
-   
-    return(
-        <div className="user-card">
-               <div>
-                 <h2>Name : {name}</h2>
-                <h3>Location: {location}</h3>
-                <h4>Bio: {bio}</h4>
-                <h3><Link to={blog}>LitCode Profile</Link></h3>
-                
-               </div>
-               <div >
-                    <img className="user-image" src={avatar_url}></img>
-               </div>
-        </div>
-    );
-}
+  return (
+    <div className="flex justify-center items-center gap-5 user-card border border-gray-600 p-4 rounded-lg">
+      <div>
+        <h2>Name : {name}</h2>
+        <h3>Location: {location}</h3>
+        <h4>Bio: {bio}</h4>
+        <h3>
+          <Link className="text-blue-500 hover:underline" to={blog}>LitCode Profile</Link>
+        </h3>
+      </div>
+      <div>
+        <img className="w-80" src={avatar_url}></img>
+      </div>
+    </div>
+  );
+};
 
 export default User;

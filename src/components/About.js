@@ -5,28 +5,18 @@ import UserClass from "./UserClass";
 class About extends React.Component {
   constructor() {
     super();
-   
   }
 
-
-  componentDidMount(){
-   
-  }
+  componentDidMount() {}
 
   render() {
-    
     return (
-      <div>
+      <div className="flex flex-col justify-center items-center gap-5">
         <h1>About</h1>
         <h2>This is about page</h2>
-        <User name={"Dipti Patil"} location={"Pune"} Contact={"9763475280"} />
+        <User />
 
-        <UserClass
-          name={"Ashish kumar"}
-          location={"Pune"}
-          Contact={"9304713226"}
-        />
-       
+        <UserClass />
       </div>
     );
   }

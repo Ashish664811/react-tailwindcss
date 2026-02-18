@@ -13,7 +13,7 @@ const RestrauntMenu = () => {
   return resInfo == null ? (
     <Shimer />
   ) : (
-    <div className="restInfo">
+    <div className="flex justify-center items-center gap-20 py-10">
       <div>
         <h1>{name}</h1>
         <h2>{cuisines?.join(", ")}</h2>
